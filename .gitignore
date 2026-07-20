@@ -1,0 +1,15 @@
+# .gitignore for .NET Solution
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+*.log
